@@ -1,0 +1,6 @@
+DISPLAY_NAME=Typebot
+DESCRIPTION=Visual chatbot builder — drag-and-drop conversation flows for websites and WhatsApp, with integrations for webhooks, Google Sheets, OpenAI and Evolution API.
+MEMORY=1536
+VERSION=24.15.0
+LANGUAGE=node
+CUSTOM_COMMAND=bash install.sh && bash start.sh
